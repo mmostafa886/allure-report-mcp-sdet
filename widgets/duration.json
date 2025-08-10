@@ -1,0 +1,1 @@
+[{"uid":"b6d280192cc9966b","name":"Demonstrates MCP-driven intelligent test data generation and form submission (simulated)","time":{"start":1754868098396,"stop":1754868098457,"duration":61},"status":"passed","severity":"normal"},{"uid":"a8e43b75c6eb56f4","name":"setup","time":{"start":1754868036259,"stop":1754868036262,"duration":3},"status":"broken","severity":"normal"}]
